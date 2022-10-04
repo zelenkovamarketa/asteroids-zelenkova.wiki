@@ -7,7 +7,7 @@ Vytvoření aplikace WPF která bude sbírat informace z webových stránek NASA
 Dokument slouží k vymezení požadavků a vlastností programu, mezi programátorem a veřejností.
 
 ## 1.3 Pro koho je dokument určený
-Dokument je určený pro tvůrce programu a pro všechny, jež chtějí program použít.
+Dokument je určený pro tvůrce programu a pro všechny, kteří chtějí program použít.
 
 # 2 Celkový popis
 
@@ -31,10 +31,7 @@ Aplikace je určena pro počítače s operačním systémem Windows 7 a novějš
 # 4 Vlastnosti systému
 
 ## 4.1 Obecné vlastnosti
-Systém bude obsahovat intuitivně seřazené objekty Sluneční soustavy, ke kterým budou po kliknutí přiloženy náležité aktuální informace, které budou získány pomocí NASA  API.
+Systém bude obsahovat seřazené objekty Sluneční soustavy, ke kterým budou po kliknutí přiloženy náležité informace, které budou získány pomocí NASA  API.
 
-# 5 Nefunkční požadavky
-
-## 5.1 Co v programu nebude
-Program nebude obsahovat informace o veškerých objektech Sluneční soustavy, pouze o těch hlavních a největších.
-
+## 4.2 Scénáře
+Uživatel spustí aplikaci na zařízení, které je připojené k internetu, z nabídky si zvolí objekt o kterém chce informace zobrazit, program požadované informace následně vypíše. V případě, že zařízení není k internetu připojeno, v aplikaci vyskočí okno, jež toto oznámí.
