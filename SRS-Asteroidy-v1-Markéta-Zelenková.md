@@ -25,11 +25,8 @@ Tento projekt je určen pro veřejnost.
 ## 3.1 Uživatelská rozhraní
 Aplikace bude vytvořena ve Windows Presentation Foundation (WPF). Tato aplikace je určena pro systém Windows 7 a novější.
 
-## 3.2 Hardwarová rozhraní
-Program je určený pro stolní počítače a laptopy.
-
-## 3.3 Softwarová rozhraní
-Aplikace je určena pro počítače s operačním systémem Windows 7 a novější.
+## 3.2 Softwarová rozhraní
+Aplikace je určena pro počítače s operačním systémem Windows 7 a novější, bude využívat NASA API, tudíž pro správnou funkci programu je nutné internetové připojení.
 
 # 4 Vlastnosti systému
 
