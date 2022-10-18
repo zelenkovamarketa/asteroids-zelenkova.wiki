@@ -11,6 +11,8 @@ Dokument je určený pro tvůrce programu a pro všechny, kteří chtějí progr
 
 # 2 Scénáře
 
+Návrh aplikace je dostupný [zde](https://www.figma.com/file/HfhtHGfWwUq1tcrTiIhsLU/Untitled?node-id=0%3A1).
+
 ## 2.1 Všechny reálné způsoby použití
 Aplikace je určena pro vzdělávací účely, nejčastější způsob využití bude tedy spuštění aplikace, zvolení požadovaného tělesa a zobrazení informací o daném tělesu. V případě, že zařízení nebude připojeno k internetu, vyskočí upozornění, jelikož aplikace ke správné funkci potřebuje připojení.
 
